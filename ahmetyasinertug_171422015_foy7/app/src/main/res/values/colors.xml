@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Blue Palette - matching the screenshot -->
+    <color name="colorPrimary">#1C3A5E</color>
+    <color name="colorPrimaryDark">#122640</color>
+    <color name="colorAccent">#2E6DA4</color>
+
+    <color name="bgBlue">#2C4F7A</color>
+    <color name="cardWhite">#F0F4F8</color>
+    <color name="titleBlue">#1C3A5E</color>
+    <color name="buttonBlue">#1C3A5E</color>
+    <color name="buttonTextWhite">#FFFFFF</color>
+    <color name="inputBorderBlue">#7FA8CC</color>
+    <color name="hintGray">#90A4AE</color>
+    <color name="linkBlue">#2E6DA4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="errorRed">#D32F2F</color>
+</resources>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Foy7 Auth App</string>
+    <string name="login_title">Login</string>
+    <string name="registration_title">Registration</string>
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="hint_email">Insert valid email</string>
+    <string name="hint_password">Your password?</string>
+    <string name="hint_password_retype">Retype your password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_signup">Sign me up!</string>
+    <string name="btn_get_password">Get Password</string>
+    <string name="link_create_account">Create an Account?</string>
+    <string name="link_want_login">Want to Login?</string>
+    <string name="link_forgot_password">Forgot Password?</string>
+    <string name="link_create_account2">Create an Account?</string>
+    <string name="hint_your_email">Your email?</string>
+</resources>

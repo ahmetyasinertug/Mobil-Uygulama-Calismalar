@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="3"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:orientation="vertical">
+        <EditText
+            android:id="@+id/editTextUrunIsmi"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_marginStart="100dp"
+            android:layout_marginTop="100dp"
+            android:hint="Ürün Adını Giriniz"
+            android:background="@drawable/edittext_selector"
+            android:drawableStart="@drawable/icon_shopping_selector" />
+
+        <EditText
+            android:id="@+id/editTextUrunFiyat"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_marginStart="100dp"
+            android:layout_marginTop="100dp"
+            android:hint="Urun Fiyatını Giriniz"
+            android:inputType="numberDecimal"
+            android:background="@drawable/edittext_selector"
+            android:drawableStart="@drawable/icon_money_selector" />
+
+        <Button
+            android:id="@+id/buttonEkle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="150dp"
+            android:layout_marginTop="100dp"
+            android:text="@string/ekle_button"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/ahmet_color"
+            android:padding="16dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+    </LinearLayout>
+
+
+</LinearLayout>

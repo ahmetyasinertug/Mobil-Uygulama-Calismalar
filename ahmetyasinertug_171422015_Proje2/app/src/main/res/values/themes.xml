@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Uygulama ana teması: ActionBar olmadan (tüm sayfalar varsayılan) -->
+    <style name="Base.Theme.Ahmetyasinertug_171422015_Proje" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+
+    <style name="Theme.Ahmetyasinertug_171422015_Proje" parent="Base.Theme.Ahmetyasinertug_171422015_Proje" />
+
+</resources>

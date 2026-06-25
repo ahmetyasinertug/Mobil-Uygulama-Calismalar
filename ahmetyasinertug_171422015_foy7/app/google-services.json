@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "141260882819",
+    "project_id": "ayemobilfoy7",
+    "storage_bucket": "ayemobilfoy7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141260882819:android:3b6cdff5e3f62af43c2cb6",
+        "android_client_info": {
+          "package_name": "com.example.ahmetyasinertug_171422015_foy7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaOm_A-rwZrPYD4z53LWS190gNBaLsX14"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

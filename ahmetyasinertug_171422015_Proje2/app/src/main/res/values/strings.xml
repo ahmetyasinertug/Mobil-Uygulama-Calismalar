@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eczane Yönetim</string>
+    <string name="login_title">Sisteme Giriş</string>
+    <string name="hint_username">Kullanıcı adınızı girin</string>
+    <string name="hint_password">Şifrenizi girin</string>
+    <string name="btn_login">GİRİŞ YAP</string>
+    <string name="btn_save">Kaydet</string>
+    <string name="btn_clear">Temizle</string>
+    <string name="btn_search">İlaç Ara</string>
+    <string name="empty_list">Henüz kayıtlı ilaç yok.</string>
+    <string-array name="medicine_categories">
+        <item>Genel</item>
+        <item>Ağrı Kesici</item>
+        <item>Antibiyotik</item>
+        <item>Vitamin</item>
+        <item>Kronik Hastalık</item>
+        <item>Soğuk Algınlığı</item>
+        <item>Kremler &amp; Merhemler</item>
+    </string-array>
+    <string name="error_empty_city">Lütfen bir şehir adı girin</string>
+    <string name="result_count_found">%1$d nöbetçi eczane bulundu — %2$s</string>
+    <string name="toast_found">✅ %1$d nöbetçi eczane bulundu</string>
+    <string name="result_count_found_local">%1$d nöbetçi eczane bulundu — %2$s (Yerel Veri)</string>
+    <string name="toast_local_fallback">⚠️ API bağlantısı kurulamadı. Yerel veriler gösteriliyor.</string>
+    <string name="toast_no_internet_local">⚠️ İnternet bağlantısı yok ve yerel veri bulunamadı.</string>
+    <string name="empty_state_not_found">\"%1$s\" için nöbetçi eczane bulunamadı.\n\nFarklı bir şehir adı deneyin.\n\nÖrnek: İstanbul, Ankara, İzmir</string>
+    <string name="pharmacy_name_unknown">İsimsiz Eczane</string>
+    <string name="pharmacy_district_format">📍 %1$s</string>
+    <string name="pharmacy_address_unknown">Adres bilgisi yok</string>
+    <string name="pharmacy_phone_format">📞 %1$s</string>
+    <string name="pharmacy_phone_unknown">Telefon bilgisi yok</string>
+</resources>

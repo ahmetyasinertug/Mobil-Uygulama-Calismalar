@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:id="@+id/etAd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ad"/>
+
+    <EditText android:id="@+id/etSoyad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Soyad"/>
+
+    <EditText android:id="@+id/etUyruk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Uyruk"/>
+
+    <EditText android:id="@+id/etTakim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Takım"/>
+
+    <EditText android:id="@+id/etYas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Yaş"
+        android:inputType="number"/>
+
+    <EditText android:id="@+id/etBeceri"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Beceri (0-100)"
+        android:inputType="number"/>
+
+    <Button android:id="@+id/btnListele"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Listele"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
